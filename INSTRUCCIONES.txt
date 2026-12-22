@@ -18,6 +18,8 @@ Explorar archivos locales.
   keys.cfg     (opcional, son mis binds)
       -> cfg
 
+  No hace falta autoexec ni ejecutar nada: el juego carga client.cfg y keys.cfg solo.
+
   parametros-steam.txt
       -> No se copia: se pega en Steam > Propiedades > Opciones de lanzamiento.
 
