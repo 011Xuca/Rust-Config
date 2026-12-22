@@ -1,0 +1,98 @@
+RUST CONFIG
+=====================
+Hecha para el motor nuevo (new-engine). Es provisoria: el juego todavia esta cambiando.
+
+Que trae
+--------
+- client.cfg              Mi configuracion completa: graficos, sonido y sensibilidad.
+- keys.cfg                Mis binds. Opcional.
+- parametros-steam.txt    Las opciones de inicio para Steam.
+
+
+1) Usar el motor nuevo (temporal)
+---------------------------------
+Hasta que salga en la version normal del juego:
+- En Steam, clic derecho en Rust > Propiedades > Game Versions & Betas
+  (Versiones del juego y betas).
+- Elegi  new-engine  y espera a que termine la descarga.
+- Es una version de prueba: puede tener errores. Si algo no anda o no encontras tu
+  servidor, volve a elegir la version normal en el mismo menu.
+
+
+2) Poner los archivos
+---------------------
+- Con el juego CERRADO: en Steam, clic derecho en Rust > Administrar > Explorar archivos locales.
+- Entra a la carpeta:  cfg
+  (si Steam esta en el disco C, por defecto es:
+   C:\Program Files (x86)\Steam\steamapps\common\Rust\cfg)
+- Si ya tenes client.cfg o keys.cfg, guarda una copia: lo que no este en los mios vuelve a
+  como viene el juego.
+- Copia client.cfg. Si queres mis binds, copia tambien keys.cfg.
+
+
+3) Opciones de inicio de Steam
+------------------------------
+- En Steam, clic derecho en Rust > Propiedades > General.
+- En "Opciones de lanzamiento" pega lo que esta en parametros-steam.txt:
+
+    -high
+
+  -high    Pide prioridad alta en el procesador. Puede que el motor nuevo la ignore.
+
+
+4) Opciones dentro del juego
+----------------------------
+- Dynamic Upscaling: Off
+- Upscaling: Quality (se ve mejor que apagado y da mas FPS)
+- Anti-Aliasing: Off (TAA si te molestan los bordes que parpadean)
+- VSync: Off
+- Max Framerate: igual o un poco mas que los Hz de tu monitor
+- Nubes, sombras e iluminacion global: Low
+- Object Quality: High (bajalo si te faltan FPS)
+- NVIDIA Reflex: activado, si aparece en el menu
+- Distancia de vision: va de 500 a 2500. El client.cfg la deja en 1500.
+  OJO: con 1500 o menos ves menos a lo lejos. Dejala asi solo si te faltan FPS;
+  si te va bien, subila en F1:
+      graphics.drawdistance 2000
+
+
+5) Ver mejor a los enemigos
+---------------------------
+El client.cfg ya saca el destello rojo al recibir dano, el sacudon de camara, las luces
+estroboscopicas, los reflejos de linternas ajenas y los tatuajes de otros. La sangre se ve
+blanca (Show Blood apagado), que resalta mas.
+- En las opciones de Accesibilidad, pone un color de nombre para tu equipo bien distinto
+  al de los enemigos.
+- NVIDIA App > Sistema > Pantallas > Color > Digital Vibrance: probalo entre 60% y 75%
+  para que los jugadores resalten del fondo.
+
+
+6) Comprobar que anda
+---------------------
+- Abri el juego, apreta F1 y escribi:  perf 1
+  (muestra los FPS; con perf 0 se saca)
+- Escribi graphics.fov y tiene que decir 90.
+
+
+Algunos binds mios
+------------------
+- Espacio           salto agachado (para subir a lugares mas altos)
+- Click derecho     apunta con mas zoom (FOV 70) y al soltar vuelve a 90
+- K                 correr solo
+- Delete            caminar solo
+- Z                 golpear solo
+- F1                consola (y muestra el combat log)
+- Alt o Mouse 4     camara libre
+- Mouse 5           hover loot
+
+
+Para tener en cuenta
+--------------------
+- El client.cfg trae mi sensibilidad (0.39) y mi volumen general (0.44): despues de
+  copiarlo, ponelos a tu gusto en las opciones.
+- El juego reescribe client.cfg cuando lo cerras, con lo que hayas cambiado en las opciones.
+
+Creditos
+--------
+Hecho por 011Xuca
+Redes: https://linktr.ee/011xuca
