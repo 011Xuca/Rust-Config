@@ -9,6 +9,19 @@ Que trae
 - parametros-steam.txt    Las opciones de inicio para Steam.
 
 
+Donde va cada archivo
+---------------------
+Para abrir la carpeta del juego: en Steam, clic derecho en Rust > Administrar >
+Explorar archivos locales.
+
+  client.cfg
+  keys.cfg     (opcional, son mis binds)
+      -> cfg
+
+  parametros-steam.txt
+      -> No se copia: se pega en Steam > Propiedades > Opciones de lanzamiento.
+
+
 1) Usar el motor nuevo (temporal)
 ---------------------------------
 Hasta que salga en la version normal del juego:
