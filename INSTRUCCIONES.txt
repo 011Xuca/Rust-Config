@@ -89,6 +89,16 @@ blanca (Show Blood apagado), que resalta mas.
 - Escribi graphics.fov y tiene que decir 90.
 
 
+Borrar mapas guardados (opcional)
+---------------------------------
+Rust guarda el mapa de cada servidor al que entraste. Borrarlos libera espacio
+(no da mas FPS) y se vuelven a descargar si entras otra vez.
+- Con el juego CERRADO: en Steam, clic derecho en Rust > Administrar >
+  Explorar archivos locales.
+- Entra a la carpeta  maps  y borra lo que hay adentro.
+- No borres  local\cache\pipelines : sin eso puede haber tirones un rato.
+
+
 Algunos binds mios
 ------------------
 - Espacio           salto agachado (para subir a lugares mas altos)
