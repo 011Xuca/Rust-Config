@@ -50,9 +50,10 @@ Hasta que salga en la version normal del juego:
 - En Steam, clic derecho en Rust > Propiedades > General.
 - En "Opciones de lanzamiento" pega lo que esta en parametros-steam.txt:
 
-    -high
+    -high +gc.buffer 4096
 
   -high    Pide prioridad alta en el procesador. Puede que el motor nuevo la ignore.
+  +gc.buffer 4096    Memoria (en MB) que el juego acumula antes de limpiarla.
 
 
 4) Opciones dentro del juego
@@ -115,7 +116,7 @@ Algunos binds mios
 
 Para tener en cuenta
 --------------------
-- El client.cfg trae mi sensibilidad (0.39) y mi volumen general (0.44): despues de
+- El client.cfg trae mi sensibilidad (0.39) y mi volumen general (0.37): despues de
   copiarlo, ponelos a tu gusto en las opciones.
 - El juego reescribe client.cfg cuando lo cerras, con lo que hayas cambiado en las opciones.
 
