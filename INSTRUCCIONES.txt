@@ -105,9 +105,11 @@ Algunos binds mios
 - Click derecho     apunta con mas zoom (FOV 70) y al soltar vuelve a 90
 - K                 correr solo
 - Delete            caminar solo
-- Z                 golpear solo
+- Z                 golpear solo (para picar AFK; se frena con click izquierdo)
+- L                 golpear solo agachado
+- Mouse 4           curarse: mantener apretado, con la jeringa o venda en el slot 6
 - F1                consola (y muestra el combat log)
-- Alt o Mouse 4     camara libre
+- Alt izquierdo     camara libre
 - Mouse 5           hover loot
 
 
