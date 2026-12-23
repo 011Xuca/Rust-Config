@@ -107,9 +107,9 @@ Algunos binds mios
 - Delete            caminar solo
 - Z                 golpear solo (para picar AFK; se frena con click izquierdo)
 - L                 golpear solo agachado
-- Mouse 4           curarse: mantener apretado, con la jeringa o venda en el slot 6
+- Click de ruedita  curarse: mantener apretado, con la jeringa o venda en el slot 6
 - F1                consola (y muestra el combat log)
-- Alt izquierdo     camara libre
+- Alt o Mouse 4     camara libre
 - Mouse 5           hover loot
 
 
