@@ -59,8 +59,9 @@ Hasta que salga en la version normal del juego:
 4) Opciones dentro del juego
 ----------------------------
 - Dynamic Upscaling: Off
-- Upscaling: Quality (se ve mejor que apagado y da mas FPS)
-- Anti-Aliasing: Off (TAA si te molestan los bordes que parpadean)
+- Upscaling: Off (si te faltan FPS, proba Quality)
+- Anti-Aliasing: activado, como viene en el client.cfg (effects.antialiasing 2).
+  Si te faltan FPS, ponelo en Off.
 - VSync: Off
 - Max Framerate: igual o un poco mas que los Hz de tu monitor
 - Nubes, sombras e iluminacion global: Low
