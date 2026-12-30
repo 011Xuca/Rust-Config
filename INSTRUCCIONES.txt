@@ -6,7 +6,6 @@ Que trae
 --------
 - client.cfg              Mi configuracion completa: graficos, sonido y sensibilidad.
 - keys.cfg                Mis binds. Opcional.
-- parametros-steam.txt    Las opciones de inicio para Steam.
 
 
 Donde va cada archivo
@@ -19,9 +18,6 @@ Explorar archivos locales.
       -> cfg
 
   No hace falta autoexec ni ejecutar nada: el juego carga client.cfg y keys.cfg solo.
-
-  parametros-steam.txt
-      -> No se copia: se pega en Steam > Propiedades > Opciones de lanzamiento.
 
 
 1) Usar el motor nuevo (temporal)
@@ -44,29 +40,16 @@ Hasta que salga en la version normal del juego:
   como viene el juego.
 - Copia client.cfg. Si queres mis binds, copia tambien keys.cfg.
 
-
-3) Opciones de inicio de Steam
-------------------------------
-- En Steam, clic derecho en Rust > Propiedades > General.
-- En "Opciones de lanzamiento" pega lo que esta en parametros-steam.txt:
-
-    -high +gc.buffer 4096
-
-  -high    Pide prioridad alta en el procesador. Puede que el motor nuevo la ignore.
-  +gc.buffer 4096    Memoria (en MB) que el juego acumula antes de limpiarla.
-
-
-4) Opciones dentro del juego
+3) Opciones dentro del juego
 ----------------------------
 - Dynamic Upscaling: Off
 - Upscaling: Off (si te faltan FPS, proba Quality)
-- Anti-Aliasing: activado, como viene en el client.cfg (effects.antialiasing 2).
-  Si te faltan FPS, ponelo en Off.
+- Anti-Aliasing: Off
 - VSync: Off
 - Max Framerate: igual o un poco mas que los Hz de tu monitor
 - Nubes, sombras e iluminacion global: Low
-- Object Quality: High (bajalo si te faltan FPS)
-- NVIDIA Reflex: activado, si aparece en el menu
+- Object Quality: Low
+- NVIDIA Reflex: activado + aumento, si aparece en el menu
 - Distancia de vision: va de 500 a 2500. El client.cfg la deja en 1500.
   OJO: con 1500 o menos ves menos a lo lejos. Dejala asi solo si te faltan FPS;
   si te va bien, subila en F1:
@@ -103,7 +86,6 @@ Rust guarda el mapa de cada servidor al que entraste. Borrarlos libera espacio
 
 Algunos binds mios
 ------------------
-- Espacio           salto agachado (para subir a lugares mas altos)
 - Click derecho     apunta con mas zoom (FOV 70) y al soltar vuelve a 90
 - K                 correr solo
 - Delete            caminar solo
@@ -117,8 +99,6 @@ Algunos binds mios
 
 Para tener en cuenta
 --------------------
-- El client.cfg trae mi sensibilidad (0.39) y mi volumen general (0.37): despues de
-  copiarlo, ponelos a tu gusto en las opciones.
 - El juego reescribe client.cfg cuando lo cerras, con lo que hayas cambiado en las opciones.
 
 Creditos
