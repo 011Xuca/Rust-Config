@@ -1,1 +1,1 @@
--high
+-high +gc.buffer 4096
